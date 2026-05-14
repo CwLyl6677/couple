@@ -3,7 +3,7 @@ description: 情侣定位 App
 version: 1.0.0+1
 
 environment:
-  sdk: '>=3.0.0 <4.0.0'
+  sdk: '>=3.5.0 <4.0.0'
 
 dependencies:
   flutter:
@@ -14,10 +14,10 @@ dependencies:
   # Socket.io 实时通信
   socket_io_client: ^2.0.3+1
   # 腾讯地图（flutter_map + 腾讯瓦片，无需 Key 注入原生层）
-  flutter_map: ^7.0.0
-  latlong2: ^0.9.0
+  flutter_map: ^8.0.0
+  latlong2: ^0.9.1
   # 定位
-  geolocator: ^13.0.0
+  geolocator: ^12.0.0
   # 权限管理
   permission_handler: ^11.3.0
   # 本地存储（保存 token、uid 等）

@@ -48,10 +48,16 @@ class _MapScreenState extends State<MapScreen> {
   }
 
   Future<void> _checkPermission() async {
-    await [
-      LocationPermission.location,
-      LocationPermission.locationAlways,
-    ].request();
+    // 检查定位服务是否开启
+    bool serviceEnabled = await Geolocator.isLocationServiceEnabled();
+    if (!serviceEnabled) return;
+
+    // 检查并请求权限
+    LocationPermission permission = await Geolocator.checkPermission();
+    if (permission == LocationPermission.denied) {
+      permission = await Geolocator.requestPermission();
+    }
+    if (permission == LocationPermission.deniedForever) return;
   }
 
   void _connectSocket() {
