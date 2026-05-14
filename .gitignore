@@ -1,0 +1,29 @@
+# Flutter
+.dart_tool/
+.packages
+.pub/
+build/
+*.lock
+pubspec.lock
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# macOS
+.DS_Store
+
+# Android
+*.apk
+*.aab
+*.jks
+*.keystore
+
+# Backend
+backend/node_modules/
+backend/data/
+backend/.env
+
+# Misc
+*.log
